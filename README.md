@@ -1,4 +1,4 @@
-# clean-water-iot
+# Clean-water-iot
 IoT-based system for filtering soapy water using sensors, Arduino and automated valves. Developed for environmental water reuse and monitoring.
 # Clean Water – IoT Filtration System
 
