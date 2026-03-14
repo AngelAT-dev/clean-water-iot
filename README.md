@@ -68,9 +68,14 @@ This project contributes to:
 - Smart monitoring of water reuse systems
 
 ---
+---
 
-## Author
+# 👨‍💻 Author
 
 Angel Jael Tolentino Altamirano  
 Computer Science Engineer  
-Cybersecurity & Emerging Technologies Enthusiast
+Cybersecurity Enthusiast  
+
+📍 Mexico  
+🔗 LinkedIn  
+https://www.linkedin.com/in/angel-jael-tolentino-altamirano-b32555346
